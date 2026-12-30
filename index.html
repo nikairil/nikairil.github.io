@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nik Airil Portfolio</title>
+<meta name="claude:search" content="A multi-page personal portfolio website of a Human-Computer Interaction student at a Malaysian university. It has pages for personal details, education, work, personal qualities and contact, plus case studies: a travel booking app wireframe set and a smart lock final year project. Styled in a calm blue and black theme with rounded cards and numbered notes.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Home"><span class="mono-box" aria-hidden="true">NA</span><span>Nik Airil Nuruddin</span></a>
+    <button class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#education" data-route="education">Education</a>
+      <a href="#internship" data-route="internship">Internship</a>
+      <a href="#work" data-route="work" data-also="travelease fcss workshop">Work</a>
+      <a href="#gallery" data-route="gallery">Gallery</a>
+      <a href="#qualities" data-route="qualities">Qualities</a>
+      <a href="#contact" data-route="contact">Contact</a>
+    </nav>
+    <div class="tools" role="group" aria-label="Display settings">
+      <button class="icon-btn" id="size-down" aria-label="Smaller text">A-</button>
+      <button class="icon-btn" id="size-up" aria-label="Larger text">A+</button>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch to dark theme" aria-pressed="false">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ================= HOME ================= -->
+<section class="page" id="page-home" data-title="Home">
+ <div class="wrap">
+  <div class="intro">
+   <div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div>
+   <img class="intro-photo" src="img/portrait.jpg" alt="Portrait of Nik Airil" width="120" height="120">
+   <p class="hello"><span class="typed">Hi, I'm Nik Airil.</span></p>
+   <h1 class="intro-h1"><span class="w" style="--d:1.9s">This&nbsp;is</span> <span class="w" style="--d:2.1s">my</span> <em class="w" style="--d:2.4s">portfolio.</em></h1>
+   <p class="lead intro-lead">Computer Science (Computer Networking) student at Universiti Teknikal Malaysia Melaka. Here you will find my background, my projects and the qualities I work with.</p>
+   <ul class="hero-values intro-values" aria-label="Personal qualities"><li style="--d:3.0s">Penyayang <span>/ caring</span></li><li style="--d:3.15s">Setia <span>/ loyal</span></li><li style="--d:3.3s">Rajin <span>/ diligent</span></li></ul>
+   <div class="row intro-cta">
+     <a class="btn primary" href="#work">See my work</a>
+     <a class="btn" href="#about">About me</a>
+   </div>
+   <a class="scroll-cue" href="#main" onclick="document.querySelector('.section').scrollIntoView({behavior:'smooth'});return false" aria-label="Scroll to the start-here section"><span></span></a>
+  </div>
+
+  <div class="section">
+    <p class="kicker">At a glance</p>
+    <h2>My portfolio in numbers</h2>
+    <div class="grid g4 stats" style="margin-top:22px">
+      <a class="card stat" href="#work"><b class="num">4</b><h3>Projects</h3><p>Final year project, network build, UI design and evaluation</p><span class="go" aria-hidden="true">&rarr;</span></a>
+      <a class="card stat" href="#internship"><b class="num">20</b><h3>Weeks of internship</h3><p>Networking at IKBN Seri Iskandar</p><span class="go" aria-hidden="true">&rarr;</span></a>
+      <a class="card stat" href="#gallery"><b class="num">26</b><h3>Photos</h3><p>Internship hands-on work and dTiX 2024</p><span class="go" aria-hidden="true">&rarr;</span></a>
+      <a class="card stat" href="#qualities"><b class="num">3</b><h3>Core values</h3><p>Penyayang, Setia and Rajin</p><span class="go" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="kicker">Start here</p>
+    <h2>Four questions a visitor usually has</h2>
+    <div class="grid g4" style="margin-top:22px">
+      <a class="card tile" href="#about"><span class="tile-num">01</span><h3>Who are you?</h3><p>Personal and contact details.</p></a>
+      <a class="card tile" href="#education"><span class="tile-num">02</span><h3>Where did you study?</h3><p>Academic history and courses.</p></a>
+      <a class="card tile" href="#work"><span class="tile-num">03</span><h3>What have you made?</h3><p>Projects with the process behind them.</p></a>
+      <a class="card tile" href="#qualities"><span class="tile-num">04</span><h3>What are you like?</h3><p>Personal qualities with evidence.</p></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="kicker">Final year project</p>
+    <h2>Naib Johan at dTiX 2024</h2>
+    <a class="card fyp-banner" href="#fcss" style="margin:22px 0 40px">
+      <img src="img/gallery/dtix-award-group.jpg" alt="Receiving the Naib Johan award at dTiX 2024, Network Systems track" loading="lazy">
+      <div class="body"><span class="tag">Politeknik Sultan Idris Shah &middot; Team of 3</span><h3>FCSS: a fingerprint and PIN smart lock for homestays</h3><p>Our diploma final year project placed as first runner-up in the Network Systems track of the 6th Digital Technology Innovation Exposition. A fingerprint sensor, a keypad and a random PIN sent over Telegram protect one door.</p><span class="btn primary">Read the case study &rarr;</span></div>
+    </a>
+    <p class="kicker">Work experience</p>
+    <h2>Intern at IKBN Seri Iskandar</h2>
+    <a class="card fyp-banner" href="#internship" style="margin:22px 0 40px">
+      <img src="img/gallery/i-cabinet-switches.jpg" alt="Switches and patch cables inside a network cabinet" loading="lazy">
+      <div class="body"><span class="tag">20 weeks &middot; Intern</span><h3>Networking, fibre optics and helping in class</h3><p>Fibre optic exercises, cabling and network configuration, plus a little teaching and looking after exams and classes for the students.</p><span class="btn primary">Read about my internship &rarr;</span></div>
+    </a>
+    <p class="kicker">Intro video</p>
+    <h2>My work in 14 seconds</h2>
+    <figure class="vid" style="margin:22px 0 40px;max-width:900px"><video controls preload="none" playsinline poster="media/intro.jpg" aria-label="Short intro video: Nik Airil and photos of his networking and project work"><source src="media/intro.mp4" type="video/mp4"></video><figcaption>Fibre splicing, rack cabling, firewall work, dTiX 2024 and the FCSS lock, in quick cuts.</figcaption></figure>
+    <p class="kicker">Work produced</p>
+    <h2>My projects</h2>
+    <div class="grid g3" style="margin-top:22px">
+      <a class="card work-card" href="#workshop">
+        <div class="thumb photo"><img src="img/workshop/p09.jpg" alt="" loading="lazy" style="object-fit:cover"></div>
+        <div class="body"><span class="tag">Networking &middot; Group 4A</span><h3>Workshop II: load balancing</h3><p>A two-site network on real equipment. My part: firewall, DHCP, DNS, NAT and BGP.</p></div>
+      </a>
+      <a class="card work-card" href="#travelease">
+        <div class="thumb"><img src="img/screens/s04.png" alt=""><img src="img/screens/s06.png" alt=""><img src="img/screens/s12.png" alt=""></div>
+        <div class="body"><span class="tag">UI design &middot; Team of 4</span><h3>TravelEase app screens</h3><p>14 connected mobile wireframes for booking rides and attraction tickets in Kuala Lumpur.</p></div>
+      </a>
+      <a class="card work-card" href="#travelease">
+        <div class="thumb plan"><b>10 tasks</b><span>10 participants</span><span>quantitative + qualitative data</span></div>
+        <div class="body"><span class="tag">Evaluation &middot; Team of 4</span><h3>Usability testing plan</h3><p>How we would test TravelEase with real users: tasks, data, participants and challenges.</p></div>
+      </a>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="page" id="page-about" data-title="About">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / About</p>
+  <p class="kicker">01 &middot; Personal and contact details</p>
+  <h1>About me</h1>
+  <div class="split" style="margin-top:34px">
+    <figure class="portrait-photo"><img src="img/portrait.jpg" alt="Portrait of Nik Airil Nuruddin in a black suit" width="800" height="1034"></figure>
+    <div>
+      <p style="font-size:1.1rem">I am a second-year Computer Science (Computer Networking) student at the Faculty of Information and Communication Technology (FTMK), Universiti Teknikal Malaysia Melaka. I came to UTeM after a Diploma in Information Technology (Digital Technology) at Politeknik Sultan Idris Shah. I enjoy hands-on work, from splicing fibre and cabling racks to building a smart lock from parts on a desk. I like helping others learn, and I try to be caring, loyal and hardworking in everything I do.</p>
+      <p>I completed a 20-week internship at IKBN Seri Iskandar, mostly in networking, and I want to keep using both sides of my studies: networking and user-centred design. <a href="#internship">Read about the internship</a>.</p>
+      <dl class="facts" style="margin-top:26px">
+        <dt>Full name</dt><dd>Nik Airil Nuruddin bin Nik Ariza</dd>
+        <dt>Programme</dt><dd>Bachelor of Computer Science (Computer Networking) with Honours, FTMK</dd>
+        <dt>University</dt><dd>Universiti Teknikal Malaysia Melaka (UTeM)</dd>
+        <dt>Study status</dt><dd>Year 2</dd>
+        <dt>Email</dt><dd>nik.airil123@gmail.com</dd>
+      </dl>
+      <div class="row" style="margin-top:26px"><a class="btn primary" href="#contact">Get in touch</a><a class="btn" href="#work">View my work</a><a class="btn" href="cv/Nik_Airil_Nuruddin_CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>Interests</h2>
+    <ul class="chips" style="margin-top:16px"><li class="chip">Interface design</li><li class="chip">Usability testing</li><li class="chip">Computer networking</li><li class="chip">Network project management</li></ul>
+  </div>
+  <div class="section">
+    <p class="kicker">Away from the screen</p>
+    <h2>Outside of study</h2>
+    <figure class="outdoor"><img data-zoom data-group="about" src="img/outdoor.jpg" alt="Nik Airil standing in front of green fields and a hill, looking to the side" width="1600" height="1200" loading="lazy"><figcaption>A break from screens and racks.</figcaption></figure>
+  </div>
+  <div class="section">
+    <h2>Skills</h2>
+    <p class="sub">What I can do, and where I have done it.</p>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card"><span class="tile-num">Networking</span><h3 style="margin:8px 0 12px">Build and secure a network</h3><ul class="chips"><li class="chip">VLANs, IPv4 and IPv6</li><li class="chip">DHCP and DNS</li><li class="chip">NAT and BGP</li><li class="chip">Firewall rules and ufw</li><li class="chip">Network cabling and configuration</li><li class="chip">Fibre optic splicing</li></ul><p style="margin:14px 0 0"><a href="#workshop">Workshop II</a> &middot; <a href="#internship">Internship</a></p></div>
+      <div class="card"><span class="tile-num">Prototyping</span><h3 style="margin:8px 0 12px">Make a working prototype</h3><ul class="chips"><li class="chip">Arduino and ESP32 circuits</li><li class="chip">Fingerprint and keypad lock</li><li class="chip">Telegram notifications</li><li class="chip">Testing and refining</li></ul><p style="margin:14px 0 0"><a href="#fcss">FCSS smart lock</a></p></div>
+      <div class="card"><span class="tile-num">Design</span><h3 style="margin:8px 0 12px">Design for the user</h3><ul class="chips"><li class="chip">Mobile wireframes</li><li class="chip">Information architecture</li><li class="chip">Usability test planning</li><li class="chip">Interaction design</li></ul><p style="margin:14px 0 0"><a href="#travelease">TravelEase</a></p></div>
+      <div class="card"><span class="tile-num">People</span><h3 style="margin:8px 0 12px">Work and teach with others</h3><ul class="chips"><li class="chip">Teamwork in groups of 3 to 4</li><li class="chip">Teaching and explaining</li><li class="chip">Supervising exams and classes</li><li class="chip">Presenting at dTiX 2024</li></ul><p style="margin:14px 0 0"><a href="#qualities">My qualities</a></p></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="page" id="page-education" data-title="Education">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Education</p>
+  <p class="kicker">02 &middot; Academic history</p>
+  <h1>Education</h1>
+  <p class="lead">Newest first.</p>
+  <ol class="timeline" style="margin-top:20px">
+    <li><span class="when">Current</span>
+      <h3><img class="logo" src="img/logos/utem.png" alt="UTeM logo" width="68" height="37"> Universiti Teknikal Malaysia Melaka (UTeM)</h3>
+      <p style="margin:4px 0 8px">Bachelor of Computer Science (Computer Networking) with Honours, Year 2. Faculty of Information and Communication Technology (FTMK).</p>
+      <ul class="chips"><li class="chip">Human-Computer Interaction</li><li class="chip">Network Project Management</li><li class="chip">CAD Modelling</li></ul></li>
+    <li><span class="when">Previous study</span>
+      <h3><img class="logo" src="img/logos/politeknik.png" alt="Politeknik Sultan Idris Shah logo" width="96" height="39"> Politeknik Sultan Idris Shah</h3>
+      <p style="margin:4px 0 8px">Diploma in Information Technology (Digital Technology), CGPA 3.62.</p>
+      <p style="margin:0">Final year project: <a href="#fcss">FCSS smart lock</a>, first runner-up (Naib Johan) at dTiX 2024.</p></li>
+    <li><span class="when">Secondary school</span>
+      <h3><img class="logo" src="img/logos/mrsm.png" alt="MRSM Lenggong logo" width="48" height="37"> MRSM Lenggong</h3>
+      <p style="margin:4px 0 0">Sijil Pelajaran Malaysia (SPM).</p></li>
+  </ol>
+  <div class="section">
+    <h2>What the HCI module made me build</h2>
+    <p class="sub">Human-Computer Interaction (BITM 2313) is the course behind the projects in this portfolio.</p>
+    <div class="grid g2" style="margin-top:22px">
+      <a class="card tile" href="#travelease"><span class="tile-num">Assignment 2</span><h3>Interface and wireframe design</h3><p>A 14-screen mobile app, designed as a team.</p></a>
+      <a class="card tile" href="#travelease"><span class="tile-num">Problem-based learning</span><h3>Evaluation</h3><p>A usability test plan for the same app.</p></a>
+    </div>
+  </div>
+  <div class="section">
+    <h2>Awards</h2>
+    <div class="grid g3" style="margin-top:18px">
+      <a class="card award" href="#fcss"><img src="img/gallery/dtix-naib-johan-basket.jpg" alt="Naib Johan prize hamper at dTiX 2024" loading="lazy"><div class="body"><span class="tag">2024 &middot; Politeknik</span><h3>Naib Johan, dTiX 2024</h3><p>6th Digital Technology Innovation Exposition, Final Year Project Competition, Network Systems track.</p></div></a>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="page" id="page-work" data-title="Work">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Work</p>
+  <p class="kicker">03 &middot; Work produced</p>
+  <h1>Work</h1>
+  <p class="lead">Each project opens into a case study with the screens, the reasoning and what I would do next.</p>
+  <div class="tabs" role="tablist" aria-label="Work sections">
+    <button class="tab" role="tab" id="tab-projects" aria-selected="true" aria-controls="panel-projects">Projects</button>
+    <button class="tab" role="tab" id="tab-qualities" aria-selected="false" aria-controls="panel-qualities" tabindex="-1">Qualities</button>
+  </div>
+  <div role="tabpanel" id="panel-projects" aria-labelledby="tab-projects">
+  <div class="row" role="group" aria-label="Filter projects" id="filters" style="margin-bottom:22px">
+    <button class="chip" data-filter="all" aria-pressed="true">All (4)</button>
+     <button class="chip" data-filter="fyp" aria-pressed="false">Final year project</button>
+    <button class="chip" data-filter="net" aria-pressed="false">Networking</button>
+     <button class="chip" data-filter="ui" aria-pressed="false">UI design</button>
+    <button class="chip" data-filter="eval" aria-pressed="false">Evaluation</button>
+    
+  </div>
+  <div class="grid g3" id="work-grid">
+    <a class="card work-card" href="#workshop" data-cat="net">
+      <div class="thumb photo"><img src="img/workshop/p09.jpg" alt="" loading="lazy" style="object-fit:cover"></div>
+      <div class="body"><span class="tag">Networking &middot; Group 4A</span><h3>Workshop II: load balancing</h3><p>A two-site network on real equipment. My part: firewall, DHCP, DNS, NAT and BGP.</p></div>
+    </a>
+    <a class="card work-card" href="#fcss" data-cat="fyp">
+      <div class="thumb photo"><img src="img/gallery/dtix-booth.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="tag">Final year project &middot; Team of 3</span><h3>FCSS smart lock</h3><p>Fingerprint, keypad and random PIN for homestay doors. Naib Johan, dTiX 2024.</p></div>
+    </a>
+    <a class="card work-card" href="#travelease" data-cat="ui">
+      <div class="thumb"><img src="img/screens/s04.png" alt=""><img src="img/screens/s06.png" alt=""><img src="img/screens/s12.png" alt=""></div>
+      <div class="body"><span class="tag">UI design &middot; Team of 4</span><h3>TravelEase app screens</h3><p>14 connected mobile wireframes for booking rides and attraction tickets in Kuala Lumpur.</p></div>
+    </a>
+    <a class="card work-card" href="#travelease" data-cat="eval">
+      <div class="thumb plan"><b>10 tasks</b><span>10 participants</span><span>quantitative + qualitative data</span></div>
+      <div class="body"><span class="tag">Evaluation &middot; Team of 4</span><h3>Usability testing plan</h3><p>How we would test TravelEase with real users.</p></div>
+    </a>
+  </div>
+  </div>
+  <div role="tabpanel" id="panel-qualities" aria-labelledby="tab-qualities" hidden>
+   <div class="grid g3">
+     <a class="card value" href="#qualities"><h3>Penyayang <span class="mono">/ caring</span></h3><p>Looking after the people I work with and the users I design for.</p></a>
+     <a class="card value" href="#qualities"><h3>Setia <span class="mono">/ loyal</span></h3><p>Staying committed to my team and to what I promised to deliver.</p></a>
+     <a class="card value" href="#qualities"><h3>Rajin <span class="mono">/ diligent</span></h3><p>Putting in steady effort until the work is done properly.</p></a>
+   </div>
+   <p style="margin-top:18px"><a class="btn" href="#qualities">See all qualities with evidence</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- ================= TRAVELEASE ================= -->
+<section class="page" id="page-travelease" data-title="TravelEase case study">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / <a href="#work">Work</a> / TravelEase</p>
+  <p class="kicker">Case study &middot; UI design and evaluation</p>
+  <h1>TravelEase: one app for the ride and the ticket</h1>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><span class="kicker">Role</span><p style="margin:0">Team member in a group of four. We designed the screens together and wrote the test plan together.</p></div>
+    <div class="card"><span class="kicker">Course</span><p style="margin:0">Human-Computer Interaction (BITM 2313): Assignment 2 and the evaluation PBL.</p></div>
+    <div class="card"><span class="kicker">Result</span><p style="margin:0">14 connected screens in four stages, and a 10-task usability test plan.</p></div>
+  </div>
+
+  <div class="section">
+    <h2>The problem</h2>
+    <p class="sub">Visitors moving around Kuala Lumpur usually juggle one app for transport and another for attraction tickets. We designed one flow that covers both, for people who are on the move and often typing with one thumb.</p>
+    <p class="sub">The screens use a strict monochrome wireframe style: thin borders, a clear type hierarchy and cross-boxes where images and icons will go. That keeps the review focused on layout and flow, not decoration.</p>
+  </div>
+
+  <div class="section">
+    <h2>The 14 screens</h2>
+    <p class="sub">Four stages: onboarding, ride booking, attraction tickets, and the ticket wallet. Select a screen to enlarge it.</p>
+    <div class="strip-wrap" style="margin-top:22px">
+      <div class="ctrl"><button class="icon-btn" id="strip-prev" aria-label="Scroll screens left">&larr;</button><button class="icon-btn" id="strip-next" aria-label="Scroll screens right">&rarr;</button><span class="mono" style="font-size:.8rem;color:var(--ink-2)">Scroll sideways or use the arrows</span></div>
+      <div class="strip" id="strip" tabindex="0" aria-label="TravelEase screens">
+        <span class="stage-label">1 Onboarding</span>
+        <figure><img data-zoom src="img/screens/s01.png" alt="Welcome screen with log in, create account and explore as guest"><figcaption><b>Welcome</b><br>Log in, sign up or explore as a guest.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s02.png" alt="Account registration form"><figcaption><b>Registration</b><br>Name, email, phone, password.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s03.png" alt="Travel preferences screen with seat choice and interests"><figcaption><b>Travel preferences</b><br>Seat, interests, QR ticket alerts.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s04.png" alt="Home hub with search and four core features"><figcaption><b>Home Hub</b><br>Search plus Book Ride, Attractions, My Trips, Profile.</figcaption></figure>
+        <span class="stage-label">2 Ride booking</span>
+        <figure><img data-zoom src="img/screens/s05.png" alt="Set route and schedule screen from KL Sentral to Bukit Bintang"><figcaption><b>Set route</b><br>Pickup, drop-off, date, passengers.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s06.png" alt="Ride options: Standard Sedan, Express Priority and Group Van XL"><figcaption><b>Ride option</b><br>Compare three vehicle tiers.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s07.png" alt="Confirm ride and payment screen with fare breakdown"><figcaption><b>Confirm and pay</b><br>Route, payment method, fare.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s08.png" alt="Booking confirmed screen with driver details"><figcaption><b>Ride confirmed</b><br>Live status, driver, message or call.</figcaption></figure>
+        <span class="stage-label">3 Attractions</span>
+        <figure><img data-zoom src="img/screens/s09.png" alt="Browse attractions with category filters"><figcaption><b>Browse attractions</b><br>Filter by category.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s10.png" alt="Select date, time slot and ticket quantity"><figcaption><b>Date, time, tickets</b><br>Chips and steppers, less typing.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s11.png" alt="Ticket checkout with order review and payment method"><figcaption><b>Ticket checkout</b><br>Review, pay, issue ticket.</figcaption></figure>
+        <span class="stage-label">4 Tickets</span>
+        <figure><img data-zoom src="img/screens/s12.png" alt="E-ticket issued with QR code"><figcaption><b>E-ticket issued</b><br>QR code, save or download offline.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s13.png" alt="My Trips list of upcoming and past bookings"><figcaption><b>My Trips</b><br>Bookings with status badges.</figcaption></figure>
+        <figure><img data-zoom src="img/screens/s14.png" alt="Full-screen ticket scanner pass"><figcaption><b>Ticket details</b><br>Large QR pass, gate and lane.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Design decisions</h2>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="card"><h3>Less typing</h3><p style="margin:8px 0 0;color:var(--ink-2)">Date and time chips and plus and minus steppers replace keyboard entry on the move.</p></div>
+      <div class="card"><h3>Clear status</h3><p style="margin:8px 0 0;color:var(--ink-2)">Every step shows where you are ("Step 1 of 3") and confirmation screens show what happened.</p></div>
+      <div class="card"><h3>Works offline</h3><p style="margin:8px 0 0;color:var(--ink-2)">The ticket pass can be saved to My Trips so the QR code opens without a signal at the gate.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>How we would test it</h2>
+    <p class="sub">Our usability test plan asks 10 participants to complete the tasks below while we collect numbers and opinions.</p>
+    <div class="grid g2" style="margin-top:22px;align-items:start">
+      <div class="table-wrap"><table>
+        <thead><tr><th>#</th><th>Task for the participant</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Open TravelEase and explore the welcome screen</td></tr>
+          <tr><td>2</td><td>Create an account</td></tr>
+          <tr><td>3</td><td>Set travel preferences</td></tr>
+          <tr><td>4</td><td>Explore the Home screen</td></tr>
+          <tr><td>5</td><td>Book a ride: KL Sentral to Bukit Bintang</td></tr>
+          <tr><td>6</td><td>Compare and select a ride option</td></tr>
+          <tr><td>7</td><td>Complete the ride payment</td></tr>
+          <tr><td>8</td><td>Find the Petronas Twin Towers Skybridge</td></tr>
+          <tr><td>9</td><td>Buy an attraction ticket</td></tr>
+          <tr><td>10</td><td>Open My Trips and show the QR code</td></tr>
+        </tbody></table></div>
+      <div class="grid" style="gap:16px">
+        <div class="card"><h3>Participants</h3><p style="margin:8px 0 0;color:var(--ink-2)">10 people: 5 occasional and 5 frequent app users, so the results cover different technology skill levels.</p></div>
+        <div class="card"><h3>Numbers we collect</h3><p style="margin:8px 0 0;color:var(--ink-2)">Tasks completed, time per task, errors and their type, people repeating the same error, and how often users look for help.</p></div>
+        <div class="card"><h3>Opinions we collect</h3><p style="margin:8px 0 0;color:var(--ink-2)">Satisfaction, comments while thinking aloud, observed hesitation, and suggestions for improvement.</p></div>
+      </div>
+    </div>
+    <h3 style="margin:34px 0 14px">Challenges we expect, and what we would do</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Challenge</th><th>Solution</th></tr></thead>
+      <tbody>
+        <tr><td>Few people volunteer to take part</td><td>Recruit more participants</td></tr>
+        <tr><td>Users differ in technology skill</td><td>Give simple instructions</td></tr>
+        <tr><td>Some users misread buttons or icons</td><td>Improve the interface after each round</td></tr>
+        <tr><td>Participants run short of time</td><td>Prepare a suitable schedule</td></tr>
+        <tr><td>Slow internet or app errors interrupt a session</td><td>Test the setup beforehand</td></tr>
+      </tbody></table></div>
+  </div>
+
+  <div class="section">
+    <h2>Keep exploring</h2>
+    <div class="row"><a class="btn" href="#work">&larr; Back to all work</a><a class="btn primary" href="#fcss">Next project: FCSS smart lock</a></div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= QUALITIES ================= -->
+<section class="page" id="page-qualities" data-title="Qualities">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Qualities</p>
+  <p class="kicker">04 &middot; Personal qualities</p>
+  <h1>Who I am to work with</h1>
+  <p class="lead">Three values I try to live by, and four working habits shown in my projects.</p>
+  <div class="grid g3" style="margin-top:24px">
+    <div class="card value"><span class="ico" aria-hidden="true">1</span><h3>Penyayang <span class="bm">/ Caring</span></h3><p style="margin:0;color:var(--ink-2)">I look after the people I work and study with, and I want the things I build to be kind to their users.</p><p class="example"><b>Example:</b> At IKBN Seri Iskandar I helped teach the students and looked after their classes and exams.</p></div>
+    <div class="card value"><span class="ico" aria-hidden="true">2</span><h3>Setia <span class="bm">/ Loyal</span></h3><p style="margin:0;color:var(--ink-2)">I stay committed to my team, my friends and the work I agreed to finish.</p><p class="example"><b>Example:</b> My FCSS teammates and I stayed together from the first prototype to presenting at dTiX 2024.</p></div>
+    <div class="card value"><span class="ico" aria-hidden="true">3</span><h3>Rajin <span class="bm">/ Diligent</span></h3><p style="margin:0;color:var(--ink-2)">I keep working steadily until a task is done properly, not only until it is due.</p><p class="example"><b>Example:</b> I completed a 20-week internship, then set up DHCP, DNS, NAT, BGP and layered firewall rules on real equipment for Workshop II.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:20px">
+    <div class="card"><h3>I think from the user's side</h3><p style="margin:8px 0 10px;color:var(--ink-2)">I ask who will use a screen and what they are trying to finish before I draw anything. The same habit applies to a lock: the FCSS keypad and fingerprint were made for a homestay guest at the door.</p><p style="margin:0"><b style="font-weight:600">Evidence:</b> <a href="#travelease">TravelEase test plan</a> &middot; <a href="#fcss">FCSS smart lock</a></p></div>
+    <div class="card"><h3>I work well in a team</h3><p style="margin:8px 0 10px;color:var(--ink-2)">Four of us shared 14 screens and one evaluation plan. Three of us built the FCSS lock, and in Workshop II my firewall work joined my group mate's VLAN access lists.</p><p style="margin:0"><b style="font-weight:600">Evidence:</b> <a href="#travelease">TravelEase</a> &middot; <a href="#fcss">FCSS</a> &middot; <a href="#workshop">Workshop II</a></p></div>
+    <div class="card"><h3>I care about details</h3><p style="margin:8px 0 10px;color:var(--ink-2)">Every screen has its states, I tested my firewall rules with a ping and a port scan, and cables and fibre joints were checked with a tester during my internship.</p><p style="margin:0"><b style="font-weight:600">Evidence:</b> <a href="#travelease">14 screens</a> &middot; <a href="#workshop">Firewall tests</a> &middot; <a href="#internship">Internship</a></p></div>
+    <div class="card"><h3>I finish what I start</h3><p style="margin:8px 0 10px;color:var(--ink-2)">Our final year project went from parts on a desk to a working prototype presented at dTiX 2024. I also saw a 20-week internship through to the end.</p><p style="margin:0"><b style="font-weight:600">Evidence:</b> <a href="#fcss">FCSS smart lock</a> &middot; <a href="#internship">Internship</a> &middot; <a href="#gallery">Gallery</a></p></div>
+  </div>
+  <div class="section">
+    <h2>Skills I used in this portfolio</h2>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="card"><h3>Design</h3><ul class="chips" style="margin-top:14px"><li class="chip">Low-fidelity wireframing</li><li class="chip">Information architecture</li><li class="chip">Interaction design</li></ul></div>
+      <div class="card"><h3>Evaluation</h3><ul class="chips" style="margin-top:14px"><li class="chip">Usability test planning</li><li class="chip">Heuristic evaluation</li><li class="chip">Data collection methods</li></ul></div>
+      <div class="card"><h3>Working with others</h3><ul class="chips" style="margin-top:14px"><li class="chip">Group collaboration</li><li class="chip">Documentation</li><li class="chip">Teaching and explaining</li><li class="chip">Supervising exams and classes</li></ul></div>
+    </div>
+    <h3 style="margin:30px 0 12px">Tools</h3>
+    <ul class="chips"><li class="chip">Cisco router CLI</li><li class="chip">Windows Server (DHCP and DNS)</li><li class="chip">Linux and ufw</li><li class="chip">Wazuh</li><li class="chip">Nmap</li><li class="chip">Fujikura 45S fusion splicer</li><li class="chip">Fluke Networks cable tester</li><li class="chip">Arduino and ESP32</li><li class="chip">Telegram</li></ul>
+  </div>
+ </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="page" id="page-contact" data-title="Contact">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Contact</p>
+  <p class="kicker">Personal and contact details</p>
+  <h1>Let's talk</h1>
+  <p class="lead">I am open to project opportunities in networking and interface design.</p>
+  <div class="grid g2" style="align-items:start;margin-top:26px">
+    <form class="form" id="contact-form" novalidate>
+      <label class="f" for="c-name">Your name<input type="text" id="c-name" autocomplete="name"><span class="err" id="e-name" aria-live="polite"></span></label>
+      <label class="f" for="c-email">Your email<input type="email" id="c-email" autocomplete="email"><span class="err" id="e-email" aria-live="polite"></span></label>
+      <label class="f" for="c-message">Message<textarea id="c-message"></textarea><span class="err" id="e-message" aria-live="polite"></span></label>
+      <div><button class="btn primary" type="submit">Preview message</button></div>
+      <div id="preview" hidden>
+        <p class="kicker">Your message is ready</p>
+        <div class="preview" id="preview-text"></div>
+        <div class="row" style="margin-top:12px"><button class="btn" type="button" id="copy-msg">Copy message</button><a class="btn" id="mail-link" href="mailto:">Open in email app</a></div>
+        <p class="mono" id="copy-note" style="font-size:.85rem;margin-top:10px" aria-live="polite"></p>
+      </div>
+    </form>
+    <div class="card">
+      <h3>Direct details</h3>
+      <dl class="facts" style="margin-top:12px">
+        <dt>Email</dt><dd><span id="my-email">nik.airil123@gmail.com</span></dd>
+        <dt>Studying at</dt><dd>FTMK, Universiti Teknikal Malaysia Melaka</dd>
+        <dt>CV</dt><dd><a href="cv/Nik_Airil_Nuruddin_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a></dd>
+      </dl>
+      <p class="mono" style="font-size:.8rem;color:var(--ink-2);margin:14px 0 0">This form does not send anything by itself. It prepares your message to copy or open in your email app.</p>
+    </div>
+  </div>
+ </div>
+</section>
+
+
+<!-- ================= FCSS ================= -->
+<section class="page" id="page-fcss" data-title="FCSS smart lock">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / <a href="#work">Work</a> / FCSS</p>
+  <p class="kicker">Final year project &middot; Diploma, Politeknik Sultan Idris Shah</p>
+  <h1>FCSS: a smart lock for homestays</h1>
+  <p class="lead">Fortresslink Cutting-Edge Smartlock System combines a fingerprint sensor, a keypad and a random PIN sent over Telegram. It was built by a team of three and placed first runner-up at dTiX 2024.</p>
+  <dl class="facts" style="margin-top:24px">
+    <dt>Result</dt><dd>Naib Johan (first runner-up), Final Year Project Competition, Network Systems track, 6th dTiX 2024</dd>
+    <dt>Team</dt><dd>Hairil Anwar bin Abd Rahman, Nik Airil Nuruddin bin Nik Ariza, Muhammad Zafran Danish bin Ahmad Zarani</dd>
+    <dt>Supervisor</dt><dd>Siti Nur Edayu binti Hashim</dd>
+    <dt>Method</dt><dd>Prototyping model: requirements analysis, quick design, prototype, review and refine</dd>
+  </dl>
+  <div class="section">
+    <h2>The problem</h2>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Weak locks, real losses</h3><p>Homestay owners can lose money and property when door locks are easy to get past.</p></div>
+      <div class="card"><h3>Few security layers</h3><p>Common systems rarely combine biometric checks with automatically generated passwords.</p></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>What we built</h2>
+    <p class="sub">Two ways to prove who you are, and a PIN that changes.</p>
+    <ol class="notes" style="margin-top:20px">
+      <li><b class="n">1</b><span><strong>Fingerprint or keypad.</strong> Guests unlock with an approved fingerprint or with a PIN typed on the keypad.</span></li>
+      <li><b class="n">2</b><span><strong>Random PIN over Telegram.</strong> The system generates a new PIN and sends it to the owner, so no key has to be handed over in person.</span></li>
+      <li><b class="n">3</b><span><strong>Clear feedback.</strong> A small display asks for the PIN and shows when the door is locked.</span></li>
+    </ol>
+    <h3 style="margin-top:28px">Main parts</h3>
+    <ul class="chips" style="margin-top:12px"><li class="chip">Arduino Uno</li><li class="chip">ESP32 (WiFi and Bluetooth)</li><li class="chip">AS608 fingerprint sensor</li><li class="chip">0.96 inch OLED display</li><li class="chip">1 channel relay module</li><li class="chip">12 V electromagnetic lock</li><li class="chip">LM7809 regulator</li></ul>
+  </div>
+  <div class="section">
+    <h2>Prototype demos</h2>
+    <p class="sub">Short clips recorded while testing. Press play to watch.</p>
+    <div class="grid g3" style="margin-top:20px"><figure class="vid"><video controls preload="none" playsinline poster="media/fcss-fingerprint-keypad.jpg" aria-label="Fingerprint sensor and 4x4 keypad on the FCSS prototype"><source src="media/fcss-fingerprint-keypad.mp4" type="video/mp4"></video><figcaption><b>Fingerprint and keypad</b><br>Fingerprint sensor and 4x4 keypad on the FCSS prototype</figcaption></figure><figure class="vid"><video controls preload="none" playsinline poster="media/fcss-lcd-pin.jpg" aria-label="Display prompts for a PIN, then shows locked"><source src="media/fcss-lcd-pin.mp4" type="video/mp4"></video><figcaption><b>Enter PIN on the display</b><br>Display prompts for a PIN, then shows locked</figcaption></figure><figure class="vid"><video controls preload="none" playsinline poster="media/fcss-pin-telegram.jpg" aria-label="Telegram messages showing new PINs generated and access granted"><source src="media/fcss-pin-telegram.mp4" type="video/mp4"></video><figcaption><b>PIN sent on Telegram</b><br>Telegram messages showing new PINs generated and access granted</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <h2>From the bench to dTiX 2024</h2>
+    <div class="gallery"><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-award-stage.jpg" alt="Receiving the Naib Johan certificate on stage at dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-award-group.jpg" alt="Team and organisers on stage after the Network Systems track prize giving" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-naib-johan-basket.jpg" alt="Prize hamper marked Naib Johan, Trek Sistem Rangkaian, dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-booth.jpg" alt="FCSS project booth with the poster at dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-booth-team.jpg" alt="The team holding certificates beside the FCSS booth" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/dtix-with-supervisor.jpg" alt="Team in suits with guests at the dTiX 2024 hall" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/build-prototype.jpg" alt="Working on the FCSS prototype at a desk" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/build-enclosure-parts.jpg" alt="Wooden enclosure parts laid out for the FCSS prototype" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="fcss" src="img/gallery/build-presenting.jpg" alt="Showing the prototype to a lecturer" loading="lazy"></figure></div>
+  </div>
+  <div class="section">
+    <h2>What I took from it</h2>
+    <p>Our conclusion was that using two checks together, with a PIN that changes each time, is stronger and still simple to use. Designing for the owner and the guest at once, with clear prompts on the display and an easy way to share access, links this project to the HCI ideas in my other work.</p>
+    <p style="margin-top:18px"><a class="btn" href="#gallery">See more photos</a> <a class="btn" href="#work">Back to all work</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="page" id="page-gallery" data-title="Gallery">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Gallery</p>
+  <p class="kicker">Work produced &middot; In the field</p>
+  <h1>Gallery</h1>
+  <p class="lead">Photos and clips from my internship and from the project I presented at dTiX 2024. Click a photo to enlarge it.</p>
+  <div class="section" style="margin-top:34px">
+    <p class="kicker">Internship</p>
+    <h2>Hands-on networking and hardware</h2>
+    <p class="sub">Fibre splicing, cable testing, rack cabling and PC hardware. <a href="#internship">Read about the internship</a>.</p>
+    <div class="gallery" style="margin-top:22px"><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-splicer-fujikura.jpg" alt="Fujikura 45S fibre fusion splicer with its screen on" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-splicer.jpg" alt="Fibre fusion splicer with the cover open" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-splicer-holder.jpg" alt="Fibre holder for the fusion splicer" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-handheld-testers.jpg" alt="Two handheld network testers on a desk" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-fluke-tester.jpg" alt="Fluke Networks tester connected to a laptop" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-cable-tester-floor-outlet.jpg" alt="Handheld cable tester used at a floor outlet" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-patching-rack.jpg" alt="Patching cables into a network switch in a rack" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-cabinet-switches.jpg" alt="Switches and patch cables inside a cabinet" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-rack-cabling.jpg" alt="Cables routed through a rack" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-patch-panel-cabinet.jpg" alt="Patch panel cabinet with loose cables" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-pc-hardware.jpg" alt="Desktop PC opened for hardware work" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-pc-motherboard.jpg" alt="Motherboard inside a PC case" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-label-printer.jpg" alt="Label printer beside an equipment list" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-wall-box-device.jpg" alt="Wall box device being installed" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="intern" src="img/gallery/i-ceiling-cabling.jpg" alt="Cabling work at ceiling level in a hall" loading="lazy"></figure></div>
+    <div class="grid g3" style="margin-top:28px"><figure class="vid"><video controls preload="none" playsinline poster="media/intern-smartlock.jpg" aria-label="A fingerprint smart lock on a door"><source src="media/intern-smartlock.mp4" type="video/mp4"></video><figcaption><b>Fingerprint smart lock</b><br>A fingerprint smart lock on a door</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <p class="kicker">Final year project</p>
+    <h2>dTiX 2024 and the FCSS build</h2>
+    <div class="gallery" style="margin-top:22px"><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-award-stage.jpg" alt="Receiving the Naib Johan certificate on stage at dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-award-group.jpg" alt="Team and organisers on stage after the Network Systems track prize giving" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-naib-johan-basket.jpg" alt="Prize hamper marked Naib Johan, Trek Sistem Rangkaian, dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-booth.jpg" alt="FCSS project booth with the poster at dTiX 2024" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-booth-team.jpg" alt="The team holding certificates beside the FCSS booth" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/dtix-with-supervisor.jpg" alt="Team in suits with guests at the dTiX 2024 hall" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/build-prototype.jpg" alt="Working on the FCSS prototype at a desk" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/build-enclosure-parts.jpg" alt="Wooden enclosure parts laid out for the FCSS prototype" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="dtix" src="img/gallery/build-presenting.jpg" alt="Showing the prototype to a lecturer" loading="lazy"></figure></div>
+    <p style="margin-top:22px"><a class="btn primary" href="#fcss">Read the FCSS case study</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- ================= INTERNSHIP ================= -->
+<section class="page" id="page-internship" data-title="Internship">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Internship</p>
+  <p class="kicker">Work experience &middot; Personal and academic</p>
+  <h1>Internship at IKBN Seri Iskandar</h1>
+  <p class="lead">A 20-week internship, mostly in networking. I practised fibre optics, did cabling and network configuration, and helped the students with teaching and exams.</p>
+  <dl class="facts" style="margin-top:24px">
+    <dt>Place</dt><dd>IKBN Seri Iskandar</dd>
+    <dt>Role</dt><dd>Intern</dd>
+    <dt>Duration</dt><dd>20 weeks</dd>
+    <dt>Main focus</dt><dd>Networking</dd>
+  </dl>
+  <div class="section">
+    <h2>What I did</h2>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card"><span class="tile-num">01</span><h3 style="margin:8px 0">Fibre optic exercises</h3><p style="margin:0;color:var(--ink-2)">Practising fibre optic work to gain hands-on experience.</p></div>
+      <div class="card"><span class="tile-num">02</span><h3 style="margin:8px 0">Cabling and configuration</h3><p style="margin:0;color:var(--ink-2)">Cabling and configuration for the network, as part of my mostly networking scope.</p></div>
+      <div class="card"><span class="tile-num">03</span><h3 style="margin:8px 0">Helping to teach</h3><p style="margin:0;color:var(--ink-2)">Teaching the IKBN students a little of what I had learned.</p></div>
+      <div class="card"><span class="tile-num">04</span><h3 style="margin:8px 0">Exams and classes</h3><p style="margin:0;color:var(--ink-2)">Looking after exams and classes for the students.</p></div>
+    </div>
+  </div>
+  <div class="section">
+    <h2>From the internship</h2>
+    <p class="sub">Click a photo to enlarge it.</p>
+    <div class="gallery" style="margin-top:20px"><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-splicer-fujikura.jpg" alt="Fujikura 45S fibre fusion splicer with its screen on" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-patching-rack.jpg" alt="Patching cables into a network switch in a rack" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-fluke-tester.jpg" alt="Fluke Networks tester connected to a laptop" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-rack-cabling.jpg" alt="Cables routed through a rack" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-cable-tester-floor-outlet.jpg" alt="Handheld cable tester used at a floor outlet" loading="lazy"></figure><figure class="gitem"><img data-zoom data-group="internpage" src="img/gallery/i-splicer.jpg" alt="Fibre fusion splicer with the cover open" loading="lazy"></figure></div>
+    <p style="margin-top:22px"><a class="btn primary" href="#gallery">See all internship photos</a> <a class="btn" href="#about">About me</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- ================= WORKSHOP II ================= -->
+<section class="page" id="page-workshop" data-title="Workshop II network project">
+ <div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / <a href="#work">Work</a> / Workshop II</p>
+  <p class="kicker">Group project &middot; Workshop II (BITU 3923) &middot; Group 4A</p>
+  <h1>Load balancing on real network equipment</h1>
+  <p class="lead">A two-site company network built on real routers, switches and servers, not a simulator. My part was the firewall, together with DHCP, DNS, NAT and BGP.</p>
+  <dl class="facts" style="margin-top:24px">
+    <dt>Project</dt><dd>Load Balancing (with Traffic Simulation)</dd>
+    <dt>Supervisor</dt><dd>Ts. Dr Wahidah binti Md Shah</dd>
+    <dt>My main scope</dt><dd>Firewall rules</dd>
+    <dt>My supporting scope</dt><dd>DHCP for IPv4 and IPv6, NAT and BGP, plus DNS on the same server</dd>
+    <dt>Extra contribution</dt><dd>Joining the firewall with the load balancer</dd>
+    <dt>Evidence</dt><dd>Photos taken 28 to 30 December 2026</dd>
+  </dl>
+  <div class="section">
+    <h2>About the project</h2>
+    <p>The scenario is a growing company of about 100 employees working from two places, Site A and Site B. As more people use the network, traffic becomes uneven and one busy server can slow down or fail. Our design spreads the traffic across servers so none is overloaded, then tests the network with simulated traffic at peak times.</p>
+    <p>The two sites are joined by a WAN link. They exchange routes using BGP, and traffic between them is protected by an IPsec VPN tunnel. Site A runs IPv4 and IPv6 together (dual-stack). My part works on the Site A network below.</p>
+    <div class="table-wrap" style="margin-top:20px"><table>
+      <caption class="sr-only">Site A VLANs</caption>
+      <thead><tr><th scope="col">VLAN</th><th scope="col">Name</th><th scope="col">IPv4 network</th><th scope="col">Gateway</th><th scope="col">DHCP range</th></tr></thead>
+      <tbody>
+        <tr><td>30</td><td>Staff</td><td>10.30.0.0/26</td><td>10.30.0.1</td><td>.2 to .62</td></tr>
+        <tr><td>40</td><td>Wireless Staff</td><td>10.30.0.64/26</td><td>10.30.0.65</td><td>.66 to .126</td></tr>
+        <tr><td>50</td><td>Guest Wi-Fi</td><td>10.30.0.128/27</td><td>10.30.0.129</td><td>.130 to .158</td></tr>
+        <tr><td>20</td><td>Servers</td><td>10.30.0.160/28</td><td>10.30.0.161</td><td>static</td></tr>
+        <tr><td>99</td><td>Management</td><td>10.30.0.176/28</td><td>10.30.0.177</td><td>static</td></tr>
+      </tbody></table></div>
+  </div>
+  <div class="section">
+    <p class="kicker">Supporting scope</p>
+    <h2>DHCP for IPv4 and IPv6</h2>
+    <p>DHCP gives a computer its network settings automatically when it joins: an address, a gateway and the DNS server. Without it, every device would be set by hand.</p>
+    <ul class="bullets">
+      <li>A scope on the Windows server for VLAN 30, 40 and 50. The router passes each request to the server with a DHCP relay, because the server sits in a different VLAN from the users.</li>
+      <li>Stateful DHCPv6 on VLAN 30 and 40, so IPv6 clients get their address from the server instead of making one up. The first 255 addresses of each prefix are kept back.</li>
+      <li>Options for clients: the DNS server for IPv4 and IPv6, and the domain name.</li>
+    </ul>
+    <div class="grid g3" style="margin-top:18px"><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p01.jpg" alt="Photo 1. Router interfaces" loading="lazy"><figcaption><b>Photo 1. Router interfaces</b><br>Each VLAN has a working gateway on the router, the WAN link 202.188.1.2 is up, and the VPN tunnel interface is up.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p02.jpg" alt="Photo 2. DHCP server scopes" loading="lazy"><figcaption><b>Photo 2. DHCP server scopes</b><br>The three scopes for Staff, Wireless and Guest are active, with their ranges and options (router, DNS, domain name).</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p03.jpg" alt="Photo 3. A Staff PC after joining" loading="lazy"><figcaption><b>Photo 3. A Staff PC after joining</b><br>The PC received its address 10.30.0.70, gateway and DNS from the DHCP server 10.30.0.162, with lease dates shown.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p04.jpg" alt="Photo 4. DHCPv6 lease and exclusion range" loading="lazy"><figcaption><b>Photo 4. DHCPv6 lease and exclusion range</b><br>A client on VLAN 40 got its IPv6 address from the DHCPv6 scope, and the exclusion range ::1 to ::ff is set.</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <p class="kicker">Supporting scope</p>
+    <h2>DNS</h2>
+    <p>DNS turns names into addresses, so users type a name instead of an IP address.</p>
+    <ul class="bullets">
+      <li>Forward and reverse zones for the group domain, with records for the web, mail and monitoring services, including IPv6 (AAAA) and mail (MX) records.</li>
+      <li>A conditional forwarder that sends questions about Site B to their DNS server, and normal forwarders for the internet.</li>
+    </ul>
+    <div class="grid g3" style="margin-top:18px"><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p05.jpg" alt="Photo 5. AAAA record for group4a.com" loading="lazy"><figcaption><b>Photo 5. AAAA record for group4a.com</b><br>The name now answers with the IPv6 address 2001:db8:30:20::10 and a test connection to it succeeded.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p06.jpg" alt="Photo 6. DNS records and forwarders" loading="lazy"><figcaption><b>Photo 6. DNS records and forwarders</b><br>The A, AAAA, CNAME and reverse records exist, and the forwarders 8.8.8.8 and 1.1.1.1 are set.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p07.jpg" alt="Photo 7. Reverse and internet lookup" loading="lazy"><figcaption><b>Photo 7. Reverse and internet lookup</b><br>10.30.0.163 resolves back to mail.group4a.com, and google.com resolves through our server, so the forwarders work.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p08.jpg" alt="Photo 8. Resolving www.group4a.com" loading="lazy"><figcaption><b>Photo 8. Resolving www.group4a.com</b><br>The name resolves to 10.30.0.163 and the test on port 443 succeeds. The source address is a Site B address, so this also shows Site B reaching our web server.</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <p class="kicker">Supporting scope</p>
+    <h2>NAT and BGP</h2>
+    <p>NAT replaces a private inside address with the router's outside address when a user goes out to the internet. BGP is the routing protocol that lets the two sites learn each other's networks through the ISP.</p>
+    <ul class="bullets">
+      <li>NAT overload rules for all our VLANs, with a rule that skips Site B traffic.</li>
+      <li>A BGP neighbour with the ISP router and network statements for our five VLANs. The session was established, with 13 prefixes received and our 5 announced.</li>
+    </ul>
+    <div class="grid g3" style="margin-top:18px"><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p09.jpg" alt="Photo 9. BGP routes on the router" loading="lazy"><figcaption><b>Photo 9. BGP routes on the router</b><br>The router learned the Site B networks and other groups' networks through the ISP neighbour 202.188.1.1.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p10.jpg" alt="Photo 10. An IPv6 route learned through BGP" loading="lazy"><figcaption><b>Photo 10. An IPv6 route learned through BGP</b><br>The IPv6 network 2001:db8:20::/48 is known through BGP, so BGP carries IPv6 as well as IPv4.</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <p class="kicker">Main scope</p>
+    <h2>Firewall in three layers</h2>
+    <p>A firewall decides which traffic may enter or leave. I used three layers so that one mistake does not leave everything open.</p>
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card"><span class="tile-num">Layer 1</span><h3 style="margin:8px 0">Router zone firewall</h3><p style="margin:0;color:var(--ink-2)">Inside VLANs form one zone and the WAN and tunnel the outside zone. Replies are allowed back in, new connections from outside are dropped, and WAN access lists block spoofed traffic.</p></div>
+      <div class="card"><span class="tile-num">Layer 2</span><h3 style="margin:8px 0">VLAN access lists</h3><p style="margin:0;color:var(--ink-2)">Each VLAN may only reach what it needs. Staff and Wireless PCs may browse (ports 80 and 443) but not ping the internet. Written by my group mate Danial. Logging shows what is blocked.</p></div>
+      <div class="card"><span class="tile-num">Layer 3</span><h3 style="margin:8px 0">Host firewall (ufw)</h3><p style="margin:0;color:var(--ink-2)">On the Linux servers, everything incoming is denied by default, then only the needed ports are allowed from the needed VLANs. Guest and Site B are denied, with logging.</p></div>
+    </div>
+    <div class="grid g3" style="margin-top:18px"><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p11.jpg" alt="Photo 11. Router firewall counters" loading="lazy"><figcaption><b>Photo 11. Router firewall counters</b><br>The WAN access list has deny rules with logging, and the inspection counters show traffic being inspected and dropped.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p12.jpg" alt="Photo 12. Router log" loading="lazy"><figcaption><b>Photo 12. Router log</b><br>The router blocked ICMP from a user VLAN to the internet and recorded it, so blocking and logging both work.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p13.jpg" alt="Photo 13. ufw on the Wazuh server" loading="lazy"><figcaption><b>Photo 13. ufw on the Wazuh server</b><br>Rules deny Guest and Site B with logging, and allow only our own VLANs to the needed ports.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p14.jpg" alt="Photo 14. Port test to 10.30.0.164" loading="lazy"><figcaption><b>Photo 14. Port test to 10.30.0.164</b><br>The allowed ports (80, 443, 445, 3000, 8086) are open, and port 55000, which has no rule for that source, is closed.</figcaption></figure><figure class="evid"><img data-zoom data-group="ws" src="img/workshop/p15.jpg" alt="Photo 15. Nmap and the ufw IPv6 rules" loading="lazy"><figcaption><b>Photo 15. Nmap and the ufw IPv6 rules</b><br>Nmap 7.98 is ready for the port scan test, and the IPv6 rules mirror the IPv4 rules.</figcaption></figure></div>
+  </div>
+  <div class="section">
+    <h2>Summary</h2>
+    <p>DHCP gives every user an address automatically, including stateful IPv6. DNS lets users and both sites find our services by name. NAT lets the private networks reach the internet, and BGP lets Site A and Site B learn each other's networks. The firewall protects the sites at three layers: the router, the VLAN access lists and the server firewalls.</p>
+    <p style="margin-top:18px"><a class="btn" href="#work">Back to all work</a> <a class="btn primary" href="#fcss">Next project: FCSS smart lock</a></p>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-btn" id="lb-prev" aria-label="Previous">&larr;</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn" id="lb-next" aria-label="Next">&rarr;</button>
+  <div class="cap" id="lb-cap"></div>
+</div>
+
+<button class="btn totop" id="totop" aria-label="Back to top">&uarr; Top</button>
+
+<section class="foot-hero" aria-label="Signature">
+  <div class="wrap">
+    <div class="foot-card">
+      <div class="chip-row"><span class="chipf f1">Computer Networking</span><span class="chipf f2">UI design</span><span class="chipf f3">Usability testing</span><span class="chipf f4">Accessibility</span><span class="chipf f5">Penyayang</span><span class="chipf f6">Setia</span><span class="chipf f7">Rajin</span></div>
+      <p class="foot-name">nik airil</p>
+      <p class="foot-sub">Designed by Nik Airil Nuruddin &middot; UTeM, 2026</p>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><h2>Nik Airil Portfolio</h2><p class="mono" style="font-size:.8rem;color:var(--ink-2)">Tip: press <kbd>1</kbd> to <kbd>6</kbd> to switch pages.</p></div>
+    <nav aria-label="Footer"><h2>Pages</h2><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#internship">Internship</a></li><li><a href="#work">Work</a></li><li><a href="#gallery">Gallery</a></li></ul></nav>
+    <nav aria-label="Footer more"><h2>More</h2><ul><li><a href="#qualities">Qualities</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
